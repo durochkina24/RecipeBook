@@ -1,0 +1,9 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- светло-зелёный фон и зелёный акцент -->
+    <SolidColorBrush x:Key="BgBrush" Color="#F4F9F0"/>
+    <SolidColorBrush x:Key="AccentBrush" Color="#3E9B4E"/>
+    <SolidColorBrush x:Key="MutedBrush" Color="#8A967F"/>
+
+</ResourceDictionary>
